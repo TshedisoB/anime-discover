@@ -104,7 +104,7 @@ function App() {
                 <h1 className="text-3xl font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
                   Anime Discovery
                 </h1>
-                <p className="text-gray-400 text-sm">Powered by RTK Query & Jikan API</p>
+                <p className="text-gray-400 text-sm">Anime information from Jikan API</p>
               </div>
             </div>
           </div>
